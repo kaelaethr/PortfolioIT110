@@ -8,8 +8,8 @@ contact links. All of the content lives in one JSON file. When the page opens,
 JavaScript fetches that file and builds every section from it, so updating the
 portfolio means editing the JSON, never the HTML.
 
-- **Repository:** https://github.com/kaelaethr/REPOSITORY-NAME
-- **Live site:** https://kaelaethr.github.io/REPOSITORY-NAME/
+- **Repository:** https://github.com/kaelaethr/PortfolioIT110
+- **Live site:** https://kaelaethr.github.io/PortfolioIT110/
 
 ## Technologies
 

@@ -473,6 +473,8 @@ ol {
   width: 100%;
   aspect-ratio: 1;
   object-fit: cover;
+  /* Keep the face in the circle: the photo is taller than it is wide. */
+  object-position: center 30%;
   border: 1px solid var(--border);
   border-radius: 50%;
   box-shadow: 0 0 80px rgb(111 115 210 / 25%);
