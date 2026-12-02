@@ -841,6 +841,8 @@ ol {
    ========================================================== */
 .site-footer {
   padding: 3rem 0 6rem;
+  /* The large wordmark must never make the page wider than the screen. */
+  overflow: hidden;
 }
 
 .footer-inner {
@@ -858,7 +860,7 @@ ol {
 .footer-wordmark {
   margin-top: 3rem;
   font-family: var(--font-display);
-  font-size: clamp(4rem, 20vw, 16rem);
+  font-size: clamp(2.5rem, 13vw, 12rem);
   font-weight: 700;
   line-height: 0.8;
   text-align: center;

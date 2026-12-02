@@ -190,9 +190,12 @@
       "description": "Third-year BSIT student. My coursework covers web development, databases, and application development, including the backend design of the KayaHomes API."
     }
   ],
+  "contact": {
+    "message": "Tell me what you're working on, what you're trying to solve, or what you'd like to bring to life."
+  },
   "socialLinks": [
     { "platform": "GitHub", "url": "https://github.com/kaelaethr", "icon": "github" },
-    { "platform": "Vimeo", "url": "https://vimeo.com/user265330427", "icon": "vimeo" }
+    { "platform": "LinkedIn", "url": "https://www.linkedin.com/in/khaiel-aldren-nasani-912703326/", "icon": "linkedin" }
   ],
   "footer": {
     "copyrightName": "Khaiel Aldren A. Nasani",
