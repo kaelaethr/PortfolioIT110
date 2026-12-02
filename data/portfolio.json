@@ -1,0 +1,201 @@
+{
+  "site": {
+    "name": "KaeloSpace",
+    "description": "Portfolio of Khaiel Aldren A. Nasani: web development, backend systems, video editing, and graphic design."
+  },
+  "personalInfo": {
+    "fullName": "Khaiel Aldren A. Nasani",
+    "nickname": "Kaelo",
+    "title": "Developer & Creative",
+    "tagline": "I build digital spaces and bring ideas to life.",
+    "summary": "Web development, backend systems, video editing, and graphic design, built with code, curiosity, and a love for creating.",
+    "profileImage": "images/profile.jpg",
+    "profileImageAlt": "The KaeloSpace logo, a purple black hole with a glowing ring.",
+    "email": "",
+    "primaryAction": {
+      "label": "View my projects",
+      "href": "#projects"
+    },
+    "secondaryAction": {
+      "label": "Get in touch",
+      "href": "#contact"
+    }
+  },
+  "sections": [
+    { "id": "about", "label": "About", "title": "Hey, I'm Kaelo." },
+    { "id": "skills", "label": "Skills", "title": "What I work with" },
+    { "id": "projects", "label": "Projects", "title": "Things I've built and made" },
+    { "id": "education", "label": "Education", "title": "Where I'm learning" },
+    { "id": "contact", "label": "Contact", "title": "Have something worth building?" }
+  ],
+  "about": {
+    "introduction": "I'm a BSIT student and developer focused on building useful software and understanding how systems work.",
+    "background": "My main interests are backend development, APIs, databases, and web applications. I also come from a creative background in video editing, graphic design, motion design, and visual storytelling, so I like bringing both sides together when I build.",
+    "interests": [
+      "Backend development and APIs",
+      "Database design",
+      "Web applications",
+      "Video editing and motion design",
+      "Graphic design"
+    ],
+    "goals": [
+      "Finish the KayaHomes API and see it work with its frontend.",
+      "Grow into a backend developer who builds reliable, well-documented systems.",
+      "Keep editing and design part of how I build and present my work."
+    ]
+  },
+  "skills": [
+    {
+      "category": "Backend",
+      "items": ["Node.js", "NestJS", "PostgreSQL", "APIs"]
+    },
+    {
+      "category": "Frontend",
+      "items": ["HTML", "CSS", "JavaScript", "TypeScript"]
+    },
+    {
+      "category": "Creative",
+      "items": ["After Effects", "DaVinci Resolve", "Photoshop"]
+    }
+  ],
+  "projects": [
+    {
+      "title": "KayaHomes",
+      "category": "Development",
+      "role": "Backend developer",
+      "status": "In development",
+      "description": "A real estate property listing and management platform for the Philippines. I'm one of the backend developers. The API is designed around three user roles, PRC-verified listings, and locations modeled down to the barangay. The image is the database's entity-relationship diagram.",
+      "image": "images/project1.jpg",
+      "imageAlt": "Entity-relationship diagram of the KayaHomes database, with tables for users, professional profiles, properties, locations, favorites, and inquiries.",
+      "technologies": ["NestJS", "Prisma", "PostgreSQL", "TypeScript"],
+      "link": "https://github.com/kaelaethr/real-estate-api",
+      "linkLabel": "View repository"
+    },
+    {
+      "title": "Digital Barangay Management System",
+      "category": "Development",
+      "role": "Web application",
+      "description": "A web-based system for organizing barangay resident records. It supports adding, editing, searching, and deleting records, exports them to XML with an XSL stylesheet, and uses a small Node.js server for audit logging and timestamped backups.",
+      "image": "images/project2.jpg",
+      "imageAlt": "The resident records screen, with a form for adding residents beside a searchable table. The names shown are placeholder data.",
+      "technologies": ["JavaScript", "Node.js", "json-server", "XML"],
+      "link": "images/project2.jpg",
+      "linkLabel": "View full screenshot"
+    },
+    {
+      "title": "KaeloSpace",
+      "category": "Development",
+      "role": "Design and development",
+      "description": "My main portfolio site, with an interactive 3D black hole and a gallery of my design and video work. This IT 110 site is a plain HTML, CSS, and JavaScript version of it.",
+      "image": "images/project3.jpg",
+      "imageAlt": "The KaeloSpace hero section, with a glowing black hole beside the headline.",
+      "technologies": ["Nuxt", "TypeScript", "Three.js"],
+      "link": "https://kaelospace.vercel.app/",
+      "linkLabel": "Visit site"
+    },
+    {
+      "title": "Y&B: Wedding Edit",
+      "category": "Video",
+      "role": "Editor",
+      "description": "An academic editing project cut in DaVinci Resolve. Footage by CWF and Michisperspective.",
+      "image": "images/project4.jpg",
+      "imageAlt": "A couple sitting together in a field at sunset, from the wedding edit.",
+      "technologies": ["DaVinci Resolve"],
+      "link": "https://vimeo.com/1241247206",
+      "linkLabel": "Watch on Vimeo"
+    },
+    {
+      "title": "Wake-Up Call",
+      "category": "Video",
+      "role": "Editor",
+      "description": "One of my films.",
+      "image": "images/project5.jpg",
+      "imageAlt": "A still from Wake-Up Call showing students in a classroom under a Finals Week title.",
+      "technologies": ["Video editing"],
+      "link": "https://vimeo.com/1241258025",
+      "linkLabel": "Watch on Vimeo"
+    },
+    {
+      "title": "After Effects Edit",
+      "category": "Video",
+      "role": "Motion design",
+      "description": "A five-second motion piece made in After Effects.",
+      "image": "images/project6.jpg",
+      "imageAlt": "The word Welcome in large white letters over a forest stream.",
+      "technologies": ["After Effects"],
+      "link": "https://vimeo.com/1241258057",
+      "linkLabel": "Watch on Vimeo"
+    },
+    {
+      "title": "Pastilangca Menu",
+      "category": "Design",
+      "role": "Graphic design",
+      "description": "Menu for Pastilangca, a jackfruit and breadnut pastil stall at a mock bazaar.",
+      "image": "images/project7.jpg",
+      "imageAlt": "A green menu showing two pastil dishes on banana leaves, with a Free Juice badge.",
+      "technologies": ["Graphic design"],
+      "link": "images/project7.jpg",
+      "linkLabel": "View full design"
+    },
+    {
+      "title": "Pastilangca Poster",
+      "category": "Design",
+      "role": "Graphic design",
+      "description": "Facebook callout poster for the Pastilangca booth at the mock bazaar.",
+      "image": "images/project8.jpg",
+      "imageAlt": "A green comic-style poster reading Today is the Day, with the booth time and location.",
+      "technologies": ["Graphic design"],
+      "link": "images/project8.jpg",
+      "linkLabel": "View full design"
+    },
+    {
+      "title": "Pastilangca Brochure",
+      "category": "Design",
+      "role": "Graphic design",
+      "description": "Outside of a tri-fold brochure for Pastilangca, with the stall's story, location, and an exclusive offer.",
+      "image": "images/project9.jpg",
+      "imageAlt": "A three-panel green brochure with the Pastilangca logo, an About Us panel, and a Where to Find Us panel.",
+      "technologies": ["Graphic design", "Print layout"],
+      "link": "images/project9.jpg",
+      "linkLabel": "View full design"
+    },
+    {
+      "title": "Echoes of Me",
+      "category": "Design",
+      "role": "Poster design",
+      "description": "Poster for Echoes of Me, a play by Sofia May Esmaya.",
+      "image": "images/project10.jpg",
+      "imageAlt": "A grey poster titled Echoes of Me, with five students and words like try harder and not enough floating around them.",
+      "technologies": ["Poster design", "Photo editing"],
+      "link": "images/project10.jpg",
+      "linkLabel": "View full design"
+    },
+    {
+      "title": "Earthquake Safety Brochure",
+      "category": "Design",
+      "role": "Graphic design",
+      "description": "Inside of an educational brochure on what to do during and after an earthquake, 13 by 8.5 inches.",
+      "image": "images/project11.jpg",
+      "imageAlt": "A brochure with During an Earthquake and After an Earthquake panels, illustrations, and first aid kits.",
+      "technologies": ["Graphic design", "Print layout"],
+      "link": "images/project11.jpg",
+      "linkLabel": "View full design"
+    }
+  ],
+  "education": [
+    {
+      "institution": "Caraga State University",
+      "program": "Bachelor of Science in Information Technology",
+      "years": "2024 – Present",
+      "description": "Third-year BSIT student. My coursework covers web development, databases, and application development, including the backend design of the KayaHomes API."
+    }
+  ],
+  "socialLinks": [
+    { "platform": "GitHub", "url": "https://github.com/kaelaethr", "icon": "github" },
+    { "platform": "Vimeo", "url": "https://vimeo.com/user265330427", "icon": "vimeo" }
+  ],
+  "footer": {
+    "copyrightName": "Khaiel Aldren A. Nasani",
+    "note": "Built with HTML, CSS, JavaScript, and JSON for IT 110."
+  }
+}
